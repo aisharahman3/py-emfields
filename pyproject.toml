@@ -1,0 +1,13 @@
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+[project]
+authors = [{name = "Iris Vermeer"}]
+name = "emfields"
+version = "0.1.0"
+description = "Coulomb interaction, stored field energy and RLC resonance."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Unlicense"}
+keywords = ["electromagnetics"]
